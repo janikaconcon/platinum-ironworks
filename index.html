@@ -207,17 +207,18 @@ section{position:relative}
 .wk-f i{font-style:normal;opacity:.55;margin-left:7px;font-size:10px}
 .wk-count{margin-left:auto;font-size:11px;letter-spacing:.14em;text-transform:uppercase;color:var(--silver-dim)}
 
-.wk-wall{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+.wk-wall{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}
 .wk-card{
   background:var(--panel);border:1px solid var(--line-soft);
   border-radius:2px;overflow:hidden;cursor:pointer;position:relative;
+  display:flex;flex-direction:column;
   transition:border-color .3s var(--ease),transform .3s var(--ease);
 }
 .wk-card:hover{border-color:rgba(199,199,199,.26);transform:translateY(-2px)}
 .wk-card.hide{display:none}
-.wk-card.feat{grid-column:span 3}
-.wk-shot{position:relative;overflow:hidden;background:var(--ink-2);aspect-ratio:4/3}
-.wk-card.feat .wk-shot{aspect-ratio:16/9}
+.wk-card.feat{grid-column:span 2;grid-row:span 2}
+.wk-shot{position:relative;overflow:hidden;background:var(--ink-2);aspect-ratio:3/2;flex:none}
+.wk-card.feat .wk-shot{aspect-ratio:auto;flex:1 1 auto;min-height:0}
 .wk-shot img{
   width:100%;height:100%;object-fit:cover;display:block;
   transition:transform .8s var(--ease),filter .5s var(--ease);
@@ -234,10 +235,10 @@ section{position:relative}
   color:var(--white);background:rgba(8,9,11,.72);border-right:1px solid var(--line-soft);
   border-bottom:1px solid var(--line-soft);padding:7px 11px;
 }
-.wk-body{padding:17px 19px 19px;border-top:1px solid var(--line-soft)}
+.wk-body{padding:15px 17px 17px;border-top:1px solid var(--line-soft);flex:none}
 .wk-card.feat .wk-body{padding:22px 26px 24px}
 .wk-card.feat .wk-body h3{font-size:1.32rem}
-.wk-body h3{font-size:1rem;font-weight:600;letter-spacing:-.012em;line-height:1.3;margin-bottom:9px}
+.wk-body h3{font-size:.97rem;font-weight:600;letter-spacing:-.012em;line-height:1.3;margin-bottom:9px}
 .wk-meta{display:flex;flex-wrap:wrap;align-items:center;gap:9px}
 .wk-tag{
   font-size:9.5px;letter-spacing:.15em;text-transform:uppercase;color:var(--steel-lit);
@@ -388,7 +389,8 @@ footer.site{background:var(--ink-2);border-top:1px solid var(--line);padding:64p
 @media(max-width:1080px){
   .svc-grid{grid-template-columns:repeat(2,1fr)}
   .wk-wall{grid-template-columns:repeat(2,1fr)}
-  .wk-card.feat{grid-column:span 2}
+  .wk-card.feat{grid-column:span 2;grid-row:span 1}
+  .wk-card.feat .wk-shot{aspect-ratio:16/9;flex:none}
   .proc{grid-template-columns:repeat(2,1fr);gap:0 26px}
   .step{padding-bottom:34px}
   .cred{grid-template-columns:1fr;gap:40px}
@@ -416,7 +418,8 @@ footer.site{background:var(--ink-2);border-top:1px solid var(--line);padding:64p
   .wrap{padding:0 20px}
   .svc-grid{grid-template-columns:1fr}
   .wk-wall{grid-template-columns:1fr}
-  .wk-card.feat{grid-column:span 1}
+  .wk-card.feat{grid-column:span 1;grid-row:span 1}
+  .wk-card.feat .wk-shot{aspect-ratio:3/2;flex:none}
   .wk-bar{gap:7px}
   .wk-f{padding:8px 12px;font-size:10px}
   .wk-count{margin-left:0;width:100%;margin-top:6px}
@@ -582,98 +585,152 @@ footer.site{background:var(--ink-2);border-top:1px solid var(--line);padding:64p
       <div class="sec-head rv">
         <div class="kicker"><i></i><span>Selected work</span></div>
         <h2>Fences, gates and steel that had to fit something.</h2>
-        <p>Pool enclosures in Gilbert, a perimeter fence in Queen Creek, staircases and roof structures for industrial clients, and custom railing for homes across the Valley.</p>
+        <p>Driveway and pool gates, picket and mesh perimeter runs, a park pavilion, a walkway canopy, mezzanine guardrail and custom perforated steel &mdash; residential, commercial and industrial work from the same shop.</p>
       </div>
 
       <div class="wk-bar rv" role="group" aria-label="Filter projects by type">
-        <button class="wk-f on" data-f="all" aria-pressed="true">All<i>7</i></button>
-        <button class="wk-f" data-f="fence" aria-pressed="false">Fence<i>2</i></button>
-        <button class="wk-f" data-f="gates" aria-pressed="false">Gates<i>2</i></button>
-        <button class="wk-f" data-f="railings" aria-pressed="false">Railings<i>1</i></button>
-        <button class="wk-f" data-f="steel" aria-pressed="false">Steel<i>2</i></button>
-        <span class="wk-count" id="wkCount">7 projects</span>
+        <button class="wk-f on" data-f="all" aria-pressed="true">All<i>12</i></button>
+        <button class="wk-f" data-f="fence" aria-pressed="false">Fence<i>5</i></button>
+        <button class="wk-f" data-f="gates" aria-pressed="false">Gates<i>3</i></button>
+        <button class="wk-f" data-f="steel" aria-pressed="false">Steel<i>4</i></button>
+        <span class="wk-count" id="wkCount">12 projects</span>
       </div>
 
       <div class="wk-wall" id="wkWall">
-        <figure class="wk-card feat rv" data-cat="fence" data-full="images/hero.jpg" data-cap="Horizontal-slat privacy fence between stucco columns — East Valley">
+        <figure class="wk-card feat rv" data-cat="gates" data-full="images/entry-gate.jpg" data-cap="Dual-swing driveway gate between masonry pillars, with matching perimeter rail — residential">
           <div class="wk-shot">
             <span class="wk-n">01</span>
-            <img src="images/hero.jpg" alt="Black horizontal-slat metal privacy fence set between stucco-clad columns, with path lighting along the base" loading="lazy" width="1200" height="900" style="object-position:50% 55%">
+            <img src="images/entry-gate.jpg" alt="Dark powder-coated dual-swing driveway gate hung between two masonry pillars, with matching low horizontal-rail fencing along the lawn" loading="lazy" width="406" height="304" style="object-position:50% 55%">
           </div>
           <figcaption class="wk-body">
-            <h3>Horizontal-slat privacy fence</h3>
-            <div class="wk-meta"><span class="wk-tag">Fence</span><span class="wk-loc">Residential &middot; East Valley</span></div>
+            <h3>Driveway entry gate</h3>
+            <div class="wk-meta"><span class="wk-tag">Gates</span><span class="wk-loc">Residential &middot; dual swing</span></div>
           </figcaption>
         </figure>
 
-        <figure class="wk-card rv" data-cat="gates" data-full="images/gate.jpg" data-cap="Custom wrought iron courtyard gate in matte black powder coat">
+        <figure class="wk-card rv" data-cat="gates" data-full="images/arbor-gate.jpg" data-cap="Pool gate with scrollwork insert under a matching arbor frame — residential">
           <div class="wk-shot">
             <span class="wk-n">02</span>
-            <img src="images/gate.jpg" alt="Matte black wrought iron courtyard gate with scrollwork in a rounded frame, mounted between stone-clad pillars" loading="lazy" width="1200" height="1557" style="object-position:50% 45%">
+            <img src="images/arbor-gate.jpg" alt="Black powder-coated pool gate with a decorative scrollwork insert, alternating-height pickets and a matching arched arbor overhead" loading="lazy" width="406" height="304" style="object-position:50% 50%">
           </div>
           <figcaption class="wk-body">
-            <h3>Courtyard entry gate</h3>
-            <div class="wk-meta"><span class="wk-tag">Gates</span><span class="wk-loc">Custom ironwork</span></div>
+            <h3>Pool gate &amp; arbor</h3>
+            <div class="wk-meta"><span class="wk-tag">Gates</span><span class="wk-loc">Residential &middot; pool</span></div>
           </figcaption>
         </figure>
 
-        <figure class="wk-card rv" data-cat="fence" data-full="images/pool.jpg" data-cap="Pool enclosure with arched walk gate — Gilbert">
+        <figure class="wk-card rv" data-cat="gates" data-full="images/ring-top-gate.jpg" data-cap="Ring-top pedestrian gate in a perimeter fence line, set against a brick column">
           <div class="wk-shot">
             <span class="wk-n">03</span>
-            <img src="images/pool.jpg" alt="Dark bronze aluminum pool enclosure with an arched walk gate, vertical slats and integrated step lighting" loading="lazy" width="1200" height="800">
+            <img src="images/ring-top-gate.jpg" alt="Black pedestrian gate with a decorative ring-top pattern along the upper rail, set in a perimeter fence beside a white brick column" loading="lazy" width="780" height="556" style="object-position:50% 50%">
           </div>
           <figcaption class="wk-body">
-            <h3>Pool enclosure</h3>
-            <div class="wk-meta"><span class="wk-tag">Fence</span><span class="wk-loc">Gilbert</span></div>
+            <h3>Ring-top walk gate</h3>
+            <div class="wk-meta"><span class="wk-tag">Gates</span><span class="wk-loc">Pedestrian &middot; decorative</span></div>
           </figcaption>
         </figure>
 
-        <figure class="wk-card rv" data-cat="gates" data-full="images/commercial.jpg" data-cap="Access-controlled pool gate with keypad and hydraulic self-closer">
+        <figure class="wk-card rv" data-cat="fence" data-full="images/mesh-gate-fence.jpg" data-cap="Wood-framed panels with welded wire mesh infill and a matching walk gate — commercial common area">
           <div class="wk-shot">
             <span class="wk-n">04</span>
-            <img src="images/commercial.jpg" alt="Black powder-coated steel pool gate with expanded metal mesh infill, keypad latch and hydraulic self-closing hinge" loading="lazy" width="1000" height="700">
+            <img src="images/mesh-gate-fence.jpg" alt="Perimeter fence of dark-stained wood-framed panels with galvanised welded wire mesh infill, including a matching swing walk gate" loading="lazy" width="406" height="270" style="object-position:50% 50%">
           </div>
           <figcaption class="wk-body">
-            <h3>Access-controlled gate</h3>
-            <div class="wk-meta"><span class="wk-tag">Gates</span><span class="wk-loc">Keypad &amp; self-closing</span></div>
+            <h3>Wood &amp; mesh panels</h3>
+            <div class="wk-meta"><span class="wk-tag">Fence</span><span class="wk-loc">Commercial &middot; common area</span></div>
           </figcaption>
         </figure>
 
-        <figure class="wk-card rv" data-cat="railings" data-full="images/rail.jpg" data-cap="Horizontal-bar stair railing on a wood-capped pony wall">
+        <figure class="wk-card rv" data-cat="fence" data-full="images/picket-perimeter.jpg" data-cap="Picket perimeter fence enclosing a lawn on a commercial site">
           <div class="wk-shot">
             <span class="wk-n">05</span>
-            <img src="images/rail.jpg" alt="Matte black horizontal-bar metal stair railing with six evenly spaced bars, mounted on a wood-capped pony wall" loading="lazy" width="1100" height="1453" style="object-position:50% 50%">
+            <img src="images/picket-perimeter.jpg" alt="Dark bronze metal picket perimeter fence with a top rail, enclosing a lawn between asphalt parking areas on a commercial site" loading="lazy" width="406" height="304" style="object-position:50% 50%">
           </div>
           <figcaption class="wk-body">
-            <h3>Stair railing</h3>
-            <div class="wk-meta"><span class="wk-tag">Railings</span><span class="wk-loc">Horizontal bar</span></div>
+            <h3>Picket perimeter</h3>
+            <div class="wk-meta"><span class="wk-tag">Fence</span><span class="wk-loc">Commercial &middot; site security</span></div>
           </figcaption>
         </figure>
 
-        <figure class="wk-card shop rv" data-cat="steel" data-full="images/weld.jpg" data-cap="Structural steel frame being welded in the shop">
+        <figure class="wk-card rv" data-cat="fence" data-full="images/mesh-perimeter.jpg" data-cap="Heavy-gauge welded mesh fence on black tubular posts — desert residential">
           <div class="wk-shot">
             <span class="wk-n">06</span>
-            <img src="images/weld.jpg" alt="Welder fabricating a large structural steel frame on a modular welding table in the shop" loading="lazy" width="1200" height="800">
+            <img src="images/mesh-perimeter.jpg" alt="Heavy-gauge galvanised welded wire mesh fence panels on black tubular posts, running across a desert residential yard" loading="lazy" width="406" height="304" style="object-position:50% 50%">
           </div>
           <figcaption class="wk-body">
-            <h3>Structural fabrication</h3>
-            <div class="wk-meta"><span class="wk-tag">Steel</span><span class="wk-loc">Shop weldment</span></div>
+            <h3>Welded mesh fence</h3>
+            <div class="wk-meta"><span class="wk-tag">Fence</span><span class="wk-loc">Residential &middot; desert lot</span></div>
           </figcaption>
         </figure>
 
-        <figure class="wk-card shop rv" data-cat="steel" data-full="images/steel.jpg" data-cap="Grinding an I-beam to finish before install">
+        <figure class="wk-card rv" data-cat="fence" data-full="images/mesh-security-fence.jpg" data-cap="Framed mesh security fence along a parking area and walkway">
           <div class="wk-shot">
             <span class="wk-n">07</span>
-            <img src="images/steel.jpg" alt="Worker grinding the edge of a steel I-beam to finish it before installation" loading="lazy" width="1100" height="2038" style="object-position:50% 42%">
+            <img src="images/mesh-security-fence.jpg" alt="Black powder-coated wire mesh panels set in rectangular steel tube frames, forming a security fence beside an asphalt parking lot and walkway" loading="lazy" width="448" height="596" style="object-position:50% 50%">
           </div>
           <figcaption class="wk-body">
-            <h3>Finish &amp; prep</h3>
-            <div class="wk-meta"><span class="wk-tag">Steel</span><span class="wk-loc">Before install</span></div>
+            <h3>Framed mesh security</h3>
+            <div class="wk-meta"><span class="wk-tag">Fence</span><span class="wk-loc">Commercial &middot; parking edge</span></div>
+          </figcaption>
+        </figure>
+
+        <figure class="wk-card rv" data-cat="steel" data-full="images/steel-pavilion.jpg" data-cap="Open-air steel pavilion with a tiered split-pitch roof — park setting">
+          <div class="wk-shot">
+            <span class="wk-n">08</span>
+            <img src="images/steel-pavilion.jpg" alt="Dark bronze powder-coated steel pavilion with a corrugated metal tiered split-pitch roof, standing in a desert park setting" loading="lazy" width="406" height="304" style="object-position:50% 50%">
+          </div>
+          <figcaption class="wk-body">
+            <h3>Steel pavilion</h3>
+            <div class="wk-meta"><span class="wk-tag">Steel</span><span class="wk-loc">Park &middot; shade structure</span></div>
+          </figcaption>
+        </figure>
+
+        <figure class="wk-card rv" data-cat="steel" data-full="images/steel-canopy.jpg" data-cap="Flat-roof steel canopy over a commercial walkway, dark blue powder coat">
+          <div class="wk-shot">
+            <span class="wk-n">09</span>
+            <img src="images/steel-canopy.jpg" alt="Dark blue powder-coated steel canopy with a rigid rectangular frame and vertical support posts, covering a commercial building walkway" loading="lazy" width="448" height="596" style="object-position:50% 50%">
+          </div>
+          <figcaption class="wk-body">
+            <h3>Walkway canopy</h3>
+            <div class="wk-meta"><span class="wk-tag">Steel</span><span class="wk-loc">Commercial &middot; entry cover</span></div>
+          </figcaption>
+        </figure>
+
+        <figure class="wk-card rv" data-cat="steel" data-full="images/safety-rail.jpg" data-cap="Safety-yellow guardrail around an elevated mezzanine — industrial warehouse">
+          <div class="wk-shot">
+            <span class="wk-n">10</span>
+            <img src="images/safety-rail.jpg" alt="Safety-yellow powder-coated tubular steel guardrail with two horizontal rails and a kickplate, running around an elevated mezzanine in an industrial warehouse" loading="lazy" width="404" height="540" style="object-position:50% 50%">
+          </div>
+          <figcaption class="wk-body">
+            <h3>Mezzanine guardrail</h3>
+            <div class="wk-meta"><span class="wk-tag">Steel</span><span class="wk-loc">Industrial &middot; safety rail</span></div>
+          </figcaption>
+        </figure>
+
+        <figure class="wk-card rv" data-cat="steel" data-full="images/trench-grate.jpg" data-cap="Custom perforated steel trench grate fabricated to fit a building edge">
+          <div class="wk-shot">
+            <span class="wk-n">11</span>
+            <img src="images/trench-grate.jpg" alt="Heavy-duty steel trench grate with a grid of circular perforations reinforced by longitudinal bars, set along a building wall at ground level" loading="lazy" width="448" height="596" style="object-position:50% 50%">
+          </div>
+          <figcaption class="wk-body">
+            <h3>Trench grate</h3>
+            <div class="wk-meta"><span class="wk-tag">Steel</span><span class="wk-loc">Custom &middot; perforated</span></div>
+          </figcaption>
+        </figure>
+
+        <figure class="wk-card rv" data-cat="steel" data-full="images/bar-frame.jpg" data-cap="Structural steel and strut framework for a commercial bar fit-out">
+          <div class="wk-shot">
+            <span class="wk-n">12</span>
+            <img src="images/bar-frame.jpg" alt="Raw structural steel square-tube framework with perforated metal strut dividers, built into a commercial bar interior during fit-out" loading="lazy" width="448" height="596" style="object-position:50% 50%">
+          </div>
+          <figcaption class="wk-body">
+            <h3>Bar fit-out frame</h3>
+            <div class="wk-meta"><span class="wk-tag">Steel</span><span class="wk-loc">Commercial &middot; interior</span></div>
           </figcaption>
         </figure>
       </div>
 
-      <p class="wk-note"><b>About these images.</b> Representative imagery of the work types we build &mdash; not photographs of specific completed jobs. Project photography for a particular build is available on request.</p>
+      <p class="wk-note"><b>About these images.</b> Photographs of Platinum Fence &amp; Iron Works installations and fabrication work. Locations are given where known; some jobs are shown before final site cleanup.</p>
     </div>
   </section>
 

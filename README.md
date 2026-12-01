@@ -20,15 +20,21 @@ All styling and scripting live inside `index.html`. There is no build step, no b
 .
 ├── index.html          # the whole site (markup, <style>, <script>)
 ├── images/
-│   ├── logo.png        # logo, background removed (used in header + footer)
-│   ├── hero.jpg        # hero photograph, horizontal-slat fence
-│   ├── gate.jpg        # courtyard gate
-│   ├── pool.jpg        # pool enclosure
-│   ├── rail.jpg        # stair railing
-│   ├── steel.jpg       # structural steel / I-beam
-│   ├── commercial.jpg  # commercial build
-│   ├── weld.jpg        # shop — welding
-│   └── logo.jpg        # original supplied logo (black background)
+│   ├── logo.png              # logo, background removed (used in header + footer)
+│   ├── hero.jpg              # hero photograph, horizontal-slat fence
+│   ├── weld.jpg              # shop — welding (Why Platinum section)
+│   ├── entry-gate.jpg        # 01 driveway entry gate (featured card)
+│   ├── arbor-gate.jpg        # 02 pool gate & arbor
+│   ├── ring-top-gate.jpg     # 03 ring-top walk gate
+│   ├── mesh-gate-fence.jpg   # 04 wood & mesh panels
+│   ├── picket-perimeter.jpg  # 05 picket perimeter
+│   ├── mesh-perimeter.jpg    # 06 welded mesh fence
+│   ├── mesh-security-fence.jpg # 07 framed mesh security
+│   ├── steel-pavilion.jpg    # 08 steel pavilion
+│   ├── steel-canopy.jpg      # 09 walkway canopy
+│   ├── safety-rail.jpg       # 10 mezzanine guardrail
+│   ├── trench-grate.jpg      # 11 trench grate
+│   └── bar-frame.jpg         # 12 bar fit-out frame
 └── README.md
 ```
 
@@ -109,7 +115,7 @@ GitHub rebuilds the site automatically within about a minute.
 ## Notes and limitations
 
 - **The contact CTAs are phone links, not a form.** Every "contact" button is a `tel:` link to (602) 369-1762. A static page cannot send anything, so no form was added rather than shipping one that appears to submit and silently discards the message. A working form needs a form service (Formspree, Netlify Forms) or a server.
-- **The project photographs are stock imagery of the work types Platinum builds**, not photographs of specific completed jobs. The Selected Work section says so in a line under the grid. Replace `images/gate.jpg` and friends with real project photography when it is available, and remove that note.
+- **The project photographs are Platinum's own work**, supplied by the client. Twelve images fill the Selected Work grid (3 gates, 5 fences, 4 steel). Several arrived at low resolution (203–390px wide) and were upscaled 2× with Lanczos resampling plus a light unsharp mask so the browser is not doing a cheap upscale; they are sharp at card size but will not hold up if enlarged far beyond it. If higher-resolution originals become available, drop them in under the same filenames — no markup change needed.
 - **Reviews** are the two public Google reviews quoted verbatim, alongside the 4.0 rating from 8 reviews as shown on the Google listing.
 - **Hours** are static text; the "open now" indicator is computed live in the browser against `America/Phoenix`, which has no daylight saving, so it stays correct year-round.
 - The Facebook page blocks automated fetching, so the phone number and owner name came from the page's public search snippet rather than a direct read.
