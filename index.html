@@ -1,0 +1,1080 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Platinum Fence &amp; Iron Works — Fence, Gate &amp; Structural Steel | Queen Creek, AZ</title>
+<meta name="description" content="Platinum Fence &amp; Iron Works designs, fabricates and installs fence and gate systems, access controls, structural and miscellaneous steel for commercial, industrial and residential projects across Arizona's East Valley. AZ-ROC 335322 | 359732.">
+<meta property="og:title" content="Platinum Fence &amp; Iron Works — Fence, Gate &amp; Structural Steel">
+<meta property="og:description" content="Design/build fence, gate, access control and structural steel in Queen Creek, Arizona. AZ-ROC 335322 | 359732.">
+<meta property="og:type" content="website">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@400;500;600;700;800&family=Barlow:wght@300;400;500;600&family=Yellowtail&display=swap" rel="stylesheet">
+<style>
+:root{
+  --ink:#08090B;
+  --ink-2:#0D1014;
+  --panel:#11151A;
+  --panel-2:#161B21;
+  --steel:#084063;
+  --steel-lit:#1B6FA8;
+  --steel-deep:#052A42;
+  --silver:#C7C7C7;
+  --silver-dim:#9A9C9B;
+  --white:#F4F5F6;
+  --line:rgba(199,199,199,.14);
+  --line-soft:rgba(199,199,199,.08);
+  --max:1240px;
+  --ease:cubic-bezier(.22,.61,.36,1);
+}
+*,*::before,*::after{box-sizing:border-box}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{
+  margin:0;background:var(--ink);color:var(--silver);
+  font-family:'Barlow',system-ui,-apple-system,sans-serif;
+  font-weight:400;font-size:17px;line-height:1.65;
+  -webkit-font-smoothing:antialiased;overflow-x:hidden;
+}
+img{max-width:100%;display:block}
+a{color:inherit;text-decoration:none}
+h1,h2,h3,h4{font-family:'Archivo',system-ui,sans-serif;color:var(--white);margin:0;line-height:1.05;letter-spacing:-.02em}
+p{margin:0}
+.wrap{width:100%;max-width:var(--max);margin:0 auto;padding:0 28px}
+.script{font-family:'Yellowtail',cursive;font-weight:400;letter-spacing:0}
+
+/* ---------- top rule + nav ---------- */
+.toprule{height:3px;background:linear-gradient(90deg,var(--steel) 0%,var(--steel-lit) 45%,var(--steel) 100%)}
+header{
+  position:sticky;top:0;z-index:80;
+  background:rgba(8,9,11,.86);
+  backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);
+  border-bottom:1px solid var(--line-soft);
+  transition:background .3s var(--ease),border-color .3s var(--ease);
+}
+header.solid{background:rgba(8,9,11,.97);border-bottom-color:var(--line)}
+.nav{display:flex;align-items:center;justify-content:space-between;gap:24px;height:78px}
+.brand{display:flex;align-items:center;gap:14px;flex-shrink:0}
+.brand img{height:46px;width:auto}
+.brand-txt{display:flex;flex-direction:column;line-height:1.1}
+.brand-txt b{font-family:'Archivo',sans-serif;font-weight:700;font-size:14px;letter-spacing:.16em;color:var(--white);text-transform:uppercase}
+.brand-txt span{font-size:10.5px;letter-spacing:.22em;color:var(--silver-dim);text-transform:uppercase;margin-top:3px}
+.navlinks{display:flex;align-items:center;gap:30px}
+.navlinks a{
+  font-size:12.5px;letter-spacing:.14em;text-transform:uppercase;font-weight:500;
+  color:var(--silver);position:relative;padding:6px 0;transition:color .2s var(--ease);
+}
+.navlinks a::after{
+  content:"";position:absolute;left:0;bottom:0;height:1px;width:0;background:var(--steel-lit);
+  transition:width .28s var(--ease);
+}
+.navlinks a:hover{color:var(--white)}
+.navlinks a:hover::after{width:100%}
+.nav-cta{
+  display:inline-flex;align-items:center;gap:9px;
+  background:var(--steel);color:var(--white);
+  font-family:'Archivo',sans-serif;font-weight:600;font-size:12.5px;
+  letter-spacing:.1em;text-transform:uppercase;
+  padding:13px 22px;border-radius:2px;border:1px solid rgba(27,111,168,.5);
+  transition:background .22s var(--ease),transform .22s var(--ease),box-shadow .22s var(--ease);
+}
+.nav-cta:hover{background:var(--steel-lit);transform:translateY(-1px);box-shadow:0 8px 24px rgba(8,64,99,.45)}
+.burger{display:none;background:none;border:1px solid var(--line);border-radius:2px;padding:10px 11px;cursor:pointer}
+.burger span{display:block;width:20px;height:1.5px;background:var(--silver);margin:4px 0;transition:.25s var(--ease)}
+.burger.open span:nth-child(1){transform:translateY(5.5px) rotate(45deg)}
+.burger.open span:nth-child(2){opacity:0}
+.burger.open span:nth-child(3){transform:translateY(-5.5px) rotate(-45deg)}
+.mobilemenu{display:none;border-top:1px solid var(--line-soft);background:var(--ink-2)}
+.mobilemenu.open{display:block}
+.mobilemenu a{
+  display:block;padding:15px 28px;font-size:13px;letter-spacing:.14em;text-transform:uppercase;
+  border-bottom:1px solid var(--line-soft);color:var(--silver);
+}
+.mobilemenu a:last-child{border-bottom:none;color:var(--steel-lit)}
+
+/* ---------- hero ---------- */
+.hero{position:relative;min-height:min(88vh,760px);display:flex;align-items:center;overflow:hidden;isolation:isolate}
+.hero-bg{position:absolute;inset:0;z-index:-2}
+.hero-bg img{width:100%;height:100%;object-fit:cover;object-position:center 42%}
+.hero-bg::after{
+  content:"";position:absolute;inset:0;
+  background:
+    linear-gradient(100deg,rgba(8,9,11,.97) 0%,rgba(8,9,11,.93) 34%,rgba(8,9,11,.62) 62%,rgba(8,9,11,.34) 100%),
+    linear-gradient(180deg,rgba(8,9,11,.72) 0%,rgba(8,9,11,0) 26%,rgba(8,9,11,.18) 62%,rgba(8,9,11,.94) 100%);
+}
+.hero-inner{padding:96px 0 84px;max-width:760px}
+.kicker{display:flex;align-items:center;gap:14px;margin-bottom:26px}
+.kicker i{display:block;width:44px;height:2px;background:var(--steel-lit);flex-shrink:0}
+.kicker span{font-size:11.5px;letter-spacing:.24em;text-transform:uppercase;color:var(--silver);font-weight:500}
+.hero h1{
+  font-size:clamp(2.5rem,5.6vw,4.5rem);font-weight:800;letter-spacing:-.035em;line-height:.98;
+  margin-bottom:26px;
+}
+.hero h1 em{font-style:normal;color:var(--steel-lit);display:block}
+.hero-sub{font-size:clamp(1rem,1.35vw,1.16rem);color:var(--silver);max-width:600px;line-height:1.7;font-weight:300}
+.hero-sub strong{color:var(--white);font-weight:500}
+.hero-actions{display:flex;flex-wrap:wrap;gap:14px;margin-top:38px}
+.btn{
+  display:inline-flex;align-items:center;gap:10px;
+  font-family:'Archivo',sans-serif;font-weight:600;font-size:13px;
+  letter-spacing:.1em;text-transform:uppercase;padding:16px 28px;border-radius:2px;
+  transition:all .22s var(--ease);border:1px solid transparent;
+}
+.btn-primary{background:var(--steel);color:var(--white);border-color:rgba(27,111,168,.55)}
+.btn-primary:hover{background:var(--steel-lit);transform:translateY(-2px);box-shadow:0 12px 30px rgba(8,64,99,.5)}
+.btn-ghost{background:transparent;color:var(--white);border-color:rgba(199,199,199,.32)}
+.btn-ghost:hover{border-color:var(--silver);background:rgba(199,199,199,.07);transform:translateY(-2px)}
+.hero-stats{
+  display:flex;flex-wrap:wrap;gap:0;margin-top:52px;
+  border-top:1px solid var(--line);padding-top:26px;
+}
+.hstat{padding-right:34px;margin-right:34px;border-right:1px solid var(--line)}
+.hstat:last-child{border-right:none;margin-right:0;padding-right:0}
+.hstat b{display:block;font-family:'Archivo',sans-serif;font-weight:700;font-size:1.5rem;color:var(--white);letter-spacing:-.02em;line-height:1.1}
+.hstat b .star{color:var(--steel-lit);font-size:1.05rem;letter-spacing:.06em}
+.hstat span{display:block;font-size:10.5px;letter-spacing:.18em;text-transform:uppercase;color:var(--silver-dim);margin-top:7px}
+.hero-badge{
+  position:absolute;right:max(28px,calc((100vw - var(--max))/2 + 28px));bottom:64px;
+  display:flex;align-items:center;gap:14px;
+  background:rgba(13,16,20,.82);backdrop-filter:blur(10px);
+  border:1px solid var(--line);border-left:2px solid var(--steel-lit);
+  padding:16px 22px;border-radius:2px;max-width:290px;
+}
+.hero-badge svg{flex-shrink:0;color:var(--steel-lit)}
+.hero-badge div{line-height:1.35}
+.hero-badge b{display:block;font-family:'Archivo',sans-serif;font-size:11.5px;letter-spacing:.14em;text-transform:uppercase;color:var(--white)}
+.hero-badge span{font-size:11.5px;color:var(--silver-dim);letter-spacing:.04em}
+
+/* ---------- marquee ---------- */
+.marquee{background:var(--steel);border-top:1px solid rgba(27,111,168,.4);border-bottom:1px solid rgba(27,111,168,.4);overflow:hidden;padding:15px 0}
+.marquee-track{display:flex;width:max-content;animation:slide 42s linear infinite}
+.marquee:hover .marquee-track{animation-play-state:paused}
+.marquee-track span{
+  font-family:'Archivo',sans-serif;font-weight:600;font-size:12px;letter-spacing:.2em;
+  text-transform:uppercase;color:rgba(244,245,246,.92);padding:0 26px;white-space:nowrap;
+  display:flex;align-items:center;gap:26px;
+}
+.marquee-track span::after{content:"";width:4px;height:4px;background:rgba(244,245,246,.5);border-radius:50%;flex-shrink:0}
+@keyframes slide{from{transform:translateX(0)}to{transform:translateX(-50%)}}
+
+/* ---------- section shell ---------- */
+section{position:relative}
+.sec{padding:104px 0}
+.sec-head{max-width:720px;margin-bottom:56px}
+.sec-head .kicker{margin-bottom:20px}
+.sec-head h2{font-size:clamp(1.9rem,3.4vw,2.9rem);font-weight:700;letter-spacing:-.03em;line-height:1.06}
+.sec-head p{margin-top:20px;color:var(--silver-dim);font-size:1.02rem;line-height:1.75;font-weight:300;max-width:620px}
+.sec-head p strong{color:var(--silver);font-weight:500}
+.alt{background:var(--ink-2);border-top:1px solid var(--line-soft);border-bottom:1px solid var(--line-soft)}
+
+/* ---------- services ---------- */
+.svc-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:1px;background:var(--line-soft);border:1px solid var(--line-soft)}
+.svc{
+  background:var(--ink);padding:38px 32px 34px;position:relative;
+  transition:background .3s var(--ease);overflow:hidden;
+}
+.svc::before{
+  content:"";position:absolute;left:0;top:0;width:2px;height:0;background:var(--steel-lit);
+  transition:height .4s var(--ease);
+}
+.svc:hover{background:var(--panel)}
+.svc:hover::before{height:100%}
+.svc-num{
+  font-family:'Archivo',sans-serif;font-weight:700;font-size:11px;letter-spacing:.2em;
+  color:var(--steel-lit);margin-bottom:22px;display:block;
+}
+.svc h3{font-size:1.22rem;font-weight:600;letter-spacing:-.015em;margin-bottom:13px;line-height:1.2}
+.svc p{font-size:.94rem;color:var(--silver-dim);line-height:1.7;font-weight:300}
+.svc ul{list-style:none;padding:0;margin:18px 0 0;display:flex;flex-wrap:wrap;gap:7px}
+.svc li{
+  font-size:10.5px;letter-spacing:.1em;text-transform:uppercase;color:var(--silver);
+  border:1px solid var(--line);padding:5px 10px;border-radius:2px;
+}
+
+/* ---------- selected work ---------- */
+.wk-bar{
+  display:flex;flex-wrap:wrap;align-items:center;gap:8px;
+  margin:0 0 30px;padding-bottom:22px;border-bottom:1px solid var(--line-soft);
+}
+.wk-f{
+  font-family:'Archivo',sans-serif;font-size:11px;font-weight:600;letter-spacing:.13em;text-transform:uppercase;
+  color:var(--silver-dim);background:transparent;border:1px solid var(--line);
+  padding:9px 15px;border-radius:2px;cursor:pointer;
+  transition:color .25s var(--ease),border-color .25s var(--ease),background .25s var(--ease);
+}
+.wk-f:hover{color:var(--white);border-color:rgba(199,199,199,.34)}
+.wk-f.on{background:var(--steel);border-color:var(--steel-lit);color:#fff}
+.wk-f i{font-style:normal;opacity:.55;margin-left:7px;font-size:10px}
+.wk-count{margin-left:auto;font-size:11px;letter-spacing:.14em;text-transform:uppercase;color:var(--silver-dim)}
+
+.wk-wall{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+.wk-card{
+  background:var(--panel);border:1px solid var(--line-soft);
+  border-radius:2px;overflow:hidden;cursor:pointer;position:relative;
+  transition:border-color .3s var(--ease),transform .3s var(--ease);
+}
+.wk-card:hover{border-color:rgba(199,199,199,.26);transform:translateY(-2px)}
+.wk-card.hide{display:none}
+.wk-card.feat{grid-column:span 3}
+.wk-shot{position:relative;overflow:hidden;background:var(--ink-2);aspect-ratio:4/3}
+.wk-card.feat .wk-shot{aspect-ratio:16/9}
+.wk-shot img{
+  width:100%;height:100%;object-fit:cover;display:block;
+  transition:transform .8s var(--ease),filter .5s var(--ease);
+  filter:saturate(.94) brightness(.94);
+}
+.wk-card:hover .wk-shot img{transform:scale(1.035);filter:saturate(1) brightness(1)}
+.wk-shot::after{
+  content:"";position:absolute;inset:0;pointer-events:none;
+  background:linear-gradient(180deg,rgba(8,9,11,.34) 0%,rgba(8,9,11,0) 26%);
+}
+.wk-n{
+  position:absolute;top:0;left:0;z-index:2;
+  font-family:'Archivo',sans-serif;font-weight:800;font-size:11px;letter-spacing:.1em;
+  color:var(--white);background:rgba(8,9,11,.72);border-right:1px solid var(--line-soft);
+  border-bottom:1px solid var(--line-soft);padding:7px 11px;
+}
+.wk-body{padding:17px 19px 19px;border-top:1px solid var(--line-soft)}
+.wk-card.feat .wk-body{padding:22px 26px 24px}
+.wk-card.feat .wk-body h3{font-size:1.32rem}
+.wk-body h3{font-size:1rem;font-weight:600;letter-spacing:-.012em;line-height:1.3;margin-bottom:9px}
+.wk-meta{display:flex;flex-wrap:wrap;align-items:center;gap:9px}
+.wk-tag{
+  font-size:9.5px;letter-spacing:.15em;text-transform:uppercase;color:var(--steel-lit);
+  border:1px solid rgba(27,111,168,.4);padding:4px 8px;border-radius:2px;white-space:nowrap;
+}
+.wk-loc{font-size:11.5px;letter-spacing:.05em;color:var(--silver-dim)}
+.wk-card.shop .wk-shot img{filter:grayscale(.4) brightness(.82) contrast(1.02)}
+.wk-card.shop:hover .wk-shot img{filter:grayscale(.15) brightness(.95)}
+.wk-card.shop .wk-tag{color:var(--silver);border-color:var(--line)}
+.wk-note{
+  margin-top:26px;padding-top:20px;border-top:1px solid var(--line-soft);
+  font-size:12.5px;color:var(--silver-dim);line-height:1.7;max-width:70ch;
+}
+.wk-note b{color:var(--silver);font-weight:500}
+
+/* ---------- process ---------- */
+.proc{display:grid;grid-template-columns:repeat(4,1fr);gap:0;border-top:1px solid var(--line);margin-top:8px}
+.step{padding:34px 26px 0 0;position:relative}
+.step::before{
+  content:"";position:absolute;top:-1px;left:0;width:0;height:2px;background:var(--steel-lit);
+  transition:width .5s var(--ease);
+}
+.step:hover::before{width:100%}
+.step-n{
+  font-family:'Archivo',sans-serif;font-weight:800;font-size:2.6rem;color:transparent;
+  -webkit-text-stroke:1px rgba(199,199,199,.3);line-height:1;margin-bottom:18px;letter-spacing:-.03em;
+  transition:color .3s var(--ease),-webkit-text-stroke-color .3s var(--ease);
+}
+.step:hover .step-n{color:var(--steel);-webkit-text-stroke-color:var(--steel-lit)}
+.step h3{font-size:1.05rem;font-weight:600;margin-bottom:10px;letter-spacing:-.01em}
+.step p{font-size:.9rem;color:var(--silver-dim);line-height:1.7;font-weight:300}
+
+/* ---------- credentials ---------- */
+.cred{display:grid;grid-template-columns:1.05fr .95fr;gap:64px;align-items:center}
+.cred-img{position:relative;border-radius:2px;overflow:hidden;border:1px solid var(--line)}
+.cred-img img{width:100%;height:100%;object-fit:cover;aspect-ratio:4/3}
+.cred-img::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(8,9,11,0) 55%,rgba(8,9,11,.55) 100%)}
+.cred-list{list-style:none;padding:0;margin:30px 0 0;display:grid;gap:0}
+.cred-list li{
+  display:flex;gap:16px;padding:18px 0;border-bottom:1px solid var(--line-soft);
+  font-size:.96rem;color:var(--silver);line-height:1.6;font-weight:300;
+}
+.cred-list li:first-child{border-top:1px solid var(--line-soft)}
+.cred-list svg{flex-shrink:0;margin-top:3px;color:var(--steel-lit)}
+.cred-list b{color:var(--white);font-weight:500}
+.roc{
+  display:inline-flex;align-items:center;gap:12px;margin-top:30px;
+  border:1px solid var(--line);border-left:2px solid var(--steel-lit);
+  padding:14px 20px;border-radius:2px;background:var(--panel);
+}
+.roc span{font-size:10.5px;letter-spacing:.18em;text-transform:uppercase;color:var(--silver-dim)}
+.roc b{font-family:'Archivo',sans-serif;font-size:13px;letter-spacing:.08em;color:var(--white);font-weight:600}
+
+/* ---------- reviews ---------- */
+.rev-top{display:flex;flex-wrap:wrap;align-items:flex-end;justify-content:space-between;gap:24px;margin-bottom:48px}
+.rating{display:flex;align-items:center;gap:18px}
+.rating .num{font-family:'Archivo',sans-serif;font-weight:800;font-size:3.2rem;color:var(--white);line-height:1;letter-spacing:-.04em}
+.rating .meta{line-height:1.4}
+.rating .stars{color:var(--steel-lit);font-size:1rem;letter-spacing:.14em}
+.rating .meta span{display:block;font-size:11.5px;letter-spacing:.14em;text-transform:uppercase;color:var(--silver-dim);margin-top:5px}
+.rev-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:20px}
+.rev{
+  background:var(--panel);border:1px solid var(--line-soft);border-radius:2px;
+  padding:34px 32px;position:relative;transition:border-color .3s var(--ease),transform .3s var(--ease);
+}
+.rev:hover{border-color:rgba(27,111,168,.45);transform:translateY(-3px)}
+.rev .q{font-family:'Archivo',sans-serif;font-size:2.6rem;line-height:.6;color:var(--steel);margin-bottom:16px;display:block}
+.rev p{font-size:1rem;line-height:1.75;color:var(--silver);font-weight:300}
+.rev footer{display:flex;align-items:center;gap:12px;margin-top:24px;padding-top:20px;border-top:1px solid var(--line-soft)}
+.rev .av{
+  width:36px;height:36px;border-radius:50%;background:var(--steel-deep);
+  display:flex;align-items:center;justify-content:center;flex-shrink:0;
+  font-family:'Archivo',sans-serif;font-weight:700;font-size:13px;color:var(--silver);
+}
+.rev .who b{display:block;font-family:'Archivo',sans-serif;font-size:13px;font-weight:600;color:var(--white);letter-spacing:.01em}
+.rev .who span{font-size:11px;letter-spacing:.1em;text-transform:uppercase;color:var(--silver-dim)}
+.rev .rs{margin-left:auto;color:var(--steel-lit);font-size:.8rem;letter-spacing:.1em}
+
+/* ---------- contact ---------- */
+.contact{display:grid;grid-template-columns:1fr 1fr;gap:0;border:1px solid var(--line);border-radius:2px;overflow:hidden;background:var(--panel)}
+.c-left{padding:52px 48px}
+.c-left h2{font-size:clamp(1.7rem,2.8vw,2.3rem);font-weight:700;letter-spacing:-.03em;margin-bottom:16px}
+.c-left > p{color:var(--silver-dim);font-size:.98rem;line-height:1.75;font-weight:300;margin-bottom:34px}
+.c-rows{display:grid;gap:0}
+.c-row{display:flex;gap:16px;padding:18px 0;border-top:1px solid var(--line-soft);align-items:flex-start}
+.c-row svg{flex-shrink:0;margin-top:4px;color:var(--steel-lit)}
+.c-row .lbl{font-size:10.5px;letter-spacing:.18em;text-transform:uppercase;color:var(--silver-dim);margin-bottom:5px}
+.c-row .val{font-size:1rem;color:var(--white);font-weight:400;line-height:1.5}
+.c-row a.val:hover{color:var(--steel-lit)}
+.c-row .val small{display:block;font-size:.85rem;color:var(--silver-dim);font-weight:300;margin-top:3px}
+.c-map{position:relative;min-height:420px;background:var(--ink-2)}
+.c-map iframe{position:absolute;inset:0;width:100%;height:100%;border:0;filter:grayscale(.55) contrast(1.05) brightness(.82)}
+.hours{display:grid;gap:0;margin-top:6px}
+.hrow{display:flex;justify-content:space-between;gap:16px;padding:7px 0;font-size:.9rem;border-bottom:1px solid var(--line-soft)}
+.hrow:last-child{border-bottom:none}
+.hrow span:first-child{color:var(--silver-dim);letter-spacing:.04em}
+.hrow span:last-child{color:var(--silver);font-variant-numeric:tabular-nums}
+.hrow.today span{color:var(--white);font-weight:500}
+.hrow.today span:first-child::before{content:"";display:inline-block;width:5px;height:5px;background:var(--steel-lit);border-radius:50%;margin-right:8px;vertical-align:middle}
+.status{
+  display:inline-flex;align-items:center;gap:8px;margin-top:16px;
+  font-size:11px;letter-spacing:.14em;text-transform:uppercase;color:var(--silver);
+  border:1px solid var(--line);padding:8px 14px;border-radius:2px;
+}
+.status i{width:6px;height:6px;border-radius:50%;background:var(--silver-dim);flex-shrink:0}
+.status.open i{background:#3FA96B;box-shadow:0 0 0 3px rgba(63,169,107,.18)}
+.status.closed i{background:#B4553F;box-shadow:0 0 0 3px rgba(180,85,63,.16)}
+
+/* ---------- footer ---------- */
+footer.site{background:var(--ink-2);border-top:1px solid var(--line);padding:64px 0 0}
+.f-top{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:44px;padding-bottom:52px}
+.f-brand img{height:56px;width:auto;margin-bottom:20px}
+.f-brand p{font-size:.9rem;color:var(--silver-dim);line-height:1.7;font-weight:300;max-width:290px}
+.f-col h4{font-family:'Archivo',sans-serif;font-size:10.5px;letter-spacing:.2em;text-transform:uppercase;color:var(--silver-dim);font-weight:600;margin-bottom:18px}
+.f-col a,.f-col p{display:block;font-size:.9rem;color:var(--silver);margin-bottom:11px;font-weight:300;transition:color .2s var(--ease)}
+.f-col a:hover{color:var(--steel-lit)}
+.f-bot{
+  border-top:1px solid var(--line-soft);padding:24px 0;
+  display:flex;flex-wrap:wrap;justify-content:space-between;gap:14px;
+  font-size:11.5px;letter-spacing:.06em;color:var(--silver-dim);
+}
+.f-bot .script{font-size:1.15rem;color:var(--steel-lit);letter-spacing:0}
+
+/* ---------- lightbox ---------- */
+.lb{
+  position:fixed;inset:0;z-index:200;background:rgba(4,5,6,.96);
+  display:none;align-items:center;justify-content:center;padding:40px;
+  backdrop-filter:blur(6px);
+}
+.lb.open{display:flex}
+.lb img{max-width:min(1100px,92vw);max-height:82vh;object-fit:contain;border:1px solid var(--line)}
+.lb-cap{position:absolute;bottom:26px;left:0;right:0;text-align:center;font-size:12px;letter-spacing:.16em;text-transform:uppercase;color:var(--silver-dim)}
+.lb-x,.lb-p,.lb-n{
+  position:absolute;background:rgba(17,21,26,.9);border:1px solid var(--line);color:var(--silver);
+  width:46px;height:46px;border-radius:2px;cursor:pointer;display:flex;align-items:center;justify-content:center;
+  font-size:20px;line-height:1;transition:all .2s var(--ease);
+}
+.lb-x:hover,.lb-p:hover,.lb-n:hover{background:var(--steel);color:#fff;border-color:var(--steel-lit)}
+.lb-x{top:26px;right:26px}
+.lb-p{left:26px;top:50%;transform:translateY(-50%)}
+.lb-n{right:26px;top:50%;transform:translateY(-50%)}
+
+/* ---------- reveal ---------- */
+.rv{opacity:0;transform:translateY(22px);transition:opacity .7s var(--ease),transform .7s var(--ease)}
+.rv.in{opacity:1;transform:none}
+
+/* ---------- responsive ---------- */
+@media(max-width:1080px){
+  .svc-grid{grid-template-columns:repeat(2,1fr)}
+  .wk-wall{grid-template-columns:repeat(2,1fr)}
+  .wk-card.feat{grid-column:span 2}
+  .proc{grid-template-columns:repeat(2,1fr);gap:0 26px}
+  .step{padding-bottom:34px}
+  .cred{grid-template-columns:1fr;gap:40px}
+  .f-top{grid-template-columns:1fr 1fr;gap:36px}
+  .hero-badge{display:none}
+}
+@media(max-width:860px){
+  .navlinks{display:none}
+  .nav-cta{display:none}
+  .burger{display:block}
+  .nav{height:70px}
+  .brand img{height:40px}
+  .sec{padding:76px 0}
+  .contact{grid-template-columns:1fr}
+  .c-map{min-height:320px}
+  .rev-grid{grid-template-columns:1fr}
+  .hero{min-height:auto}
+  .hero-inner{padding:72px 0 64px}
+  .hero-stats{gap:0}
+  .hstat{padding-right:22px;margin-right:22px}
+  .hstat b{font-size:1.25rem}
+  .c-left{padding:38px 28px}
+}
+@media(max-width:620px){
+  .wrap{padding:0 20px}
+  .svc-grid{grid-template-columns:1fr}
+  .wk-wall{grid-template-columns:1fr}
+  .wk-card.feat{grid-column:span 1}
+  .wk-bar{gap:7px}
+  .wk-f{padding:8px 12px;font-size:10px}
+  .wk-count{margin-left:0;width:100%;margin-top:6px}
+  .proc{grid-template-columns:1fr}
+  .f-top{grid-template-columns:1fr}
+  .hero-stats{flex-direction:column;gap:18px}
+  .hstat{border-right:none;margin-right:0;padding-right:0;padding-bottom:16px;border-bottom:1px solid var(--line-soft)}
+  .hstat:last-child{border-bottom:none;padding-bottom:0}
+  .rev-top{flex-direction:column;align-items:flex-start}
+  .lb{padding:16px}
+  .lb-p{left:8px}.lb-n{right:8px}
+  .lb-x{top:10px;right:10px}
+}
+@media(prefers-reduced-motion:reduce){
+  *{animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important}
+  html{scroll-behavior:auto}
+  .rv{opacity:1;transform:none}
+}
+</style>
+</head>
+<body>
+<div class="toprule"></div>
+
+<header id="hdr">
+  <div class="wrap nav">
+    <a href="#top" class="brand" aria-label="Platinum Fence and Iron Works — home">
+      <img src="images/logo.png" alt="Platinum Fence &amp; Iron Works logo">
+      <span class="brand-txt"><b>Platinum</b><span>Fence &amp; Iron Works</span></span>
+    </a>
+    <nav class="navlinks" aria-label="Main">
+      <a href="#services">Services</a>
+      <a href="#projects">Projects</a>
+      <a href="#process">Process</a>
+      <a href="#reviews">Reviews</a>
+      <a href="#contact">Contact</a>
+    </nav>
+    <a href="tel:+16023691762" class="nav-cta">
+      <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1 1 .4 1.9.7 2.8a2 2 0 0 1-.5 2.1L8.1 9.9a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.8.7a2 2 0 0 1 1.7 2z"/></svg>
+      (602) 369-1762
+    </a>
+    <button class="burger" id="burger" aria-label="Menu" aria-expanded="false" aria-controls="mmenu">
+      <span></span><span></span><span></span>
+    </button>
+  </div>
+  <div class="mobilemenu" id="mmenu">
+    <a href="#services">Services</a>
+    <a href="#projects">Projects</a>
+    <a href="#process">Process</a>
+    <a href="#reviews">Reviews</a>
+    <a href="#contact">Contact</a>
+    <a href="tel:+16023691762">Call (602) 369-1762</a>
+  </div>
+</header>
+
+<main id="top">
+
+  <!-- HERO -->
+  <section class="hero">
+    <div class="hero-bg">
+      <img src="images/hero.jpg" alt="Modern horizontal-slat metal fence with stucco columns at an Arizona home" fetchpriority="high">
+    </div>
+    <div class="wrap">
+      <div class="hero-inner">
+        <div class="kicker"><i></i><span>Queen Creek, Arizona &middot; AZ-ROC 335322 | 359732</span></div>
+        <h1>Fence, gate &amp; steel.<em>Built to the line.</em></h1>
+        <p class="hero-sub">Platinum Fence &amp; Iron Works designs, fabricates and installs <strong>fence and gate systems, access controls, structural and miscellaneous steel</strong> for commercial, industrial and residential projects across Arizona's East Valley.</p>
+        <div class="hero-actions">
+          <a href="tel:+16023691762" class="btn btn-primary">
+            <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1 1 .4 1.9.7 2.8a2 2 0 0 1-.5 2.1L8.1 9.9a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.8.7a2 2 0 0 1 1.7 2z"/></svg>
+            Request a proposal
+          </a>
+          <a href="#projects" class="btn btn-ghost">See the work</a>
+        </div>
+        <div class="hero-stats">
+          <div class="hstat">
+            <b>4.0 <span class="star">★★★★</span></b>
+            <span>Google rating &middot; 8 reviews</span>
+          </div>
+          <div class="hstat">
+            <b>2</b>
+            <span>AZ-ROC licenses</span>
+          </div>
+          <div class="hstat">
+            <b>COM &middot; IND &middot; RES</b>
+            <span>Project types</span>
+          </div>
+          <div class="hstat">
+            <b>Free</b>
+            <span>Consultations &amp; proposals</span>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="hero-badge">
+      <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M12 2 4 5v6c0 5 3.4 9.4 8 11 4.6-1.6 8-6 8-11V5l-8-3z"/><path d="m9 12 2 2 4-4"/></svg>
+      <div>
+        <b>Licensed &amp; bonded</b>
+        <span>AZ-ROC 335322 &middot; 359732</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- MARQUEE -->
+  <div class="marquee" aria-hidden="true">
+    <div class="marquee-track">
+      <span>Fence &amp; Gate Systems</span><span>Access Controls</span><span>Structural Steel</span><span>Miscellaneous Steel</span><span>Custom Railings</span><span>Pool Fencing</span><span>Privacy Fencing</span><span>Design / Build</span>
+      <span>Fence &amp; Gate Systems</span><span>Access Controls</span><span>Structural Steel</span><span>Miscellaneous Steel</span><span>Custom Railings</span><span>Pool Fencing</span><span>Privacy Fencing</span><span>Design / Build</span>
+    </div>
+  </div>
+
+  <!-- SERVICES -->
+  <section class="sec" id="services">
+    <div class="wrap">
+      <div class="sec-head rv">
+        <div class="kicker"><i></i><span>What we do</span></div>
+        <h2>One shop from the first sketch to the last weld.</h2>
+        <p>Most contractors install. We <strong>fabricate and install</strong> — which means the gate that has to fit an odd opening, the railing that has to match an existing profile, and the steel that has to land on a schedule all come out of the same shop.</p>
+      </div>
+      <div class="svc-grid">
+        <article class="svc rv">
+          <span class="svc-num">01</span>
+          <h3>Fence &amp; Gate Systems</h3>
+          <p>Ornamental iron, pool fencing, privacy and perimeter fence, and automated driveway gates — designed for the opening, not adapted to it.</p>
+          <ul><li>Ornamental iron</li><li>Pool fence</li><li>Privacy</li><li>Driveway gates</li></ul>
+        </article>
+        <article class="svc rv">
+          <span class="svc-num">02</span>
+          <h3>Access Controls</h3>
+          <p>Keypads, card readers, intercoms and self-closing safety hardware, integrated into the gate so the entry works the way the site actually operates.</p>
+          <ul><li>Keypads</li><li>Card readers</li><li>Intercom</li><li>Safety hinges</li></ul>
+        </article>
+        <article class="svc rv">
+          <span class="svc-num">03</span>
+          <h3>Structural Steel</h3>
+          <p>Beams, columns, container roof structures and mezzanines — fabricated to shop drawings and installed to the engineered detail.</p>
+          <ul><li>Beams &amp; columns</li><li>Roof structures</li><li>Mezzanines</li></ul>
+        </article>
+        <article class="svc rv">
+          <span class="svc-num">04</span>
+          <h3>Miscellaneous Steel</h3>
+          <p>The pieces nobody stocks: staircases, TV mount frames, dog runs, brackets and one-off fabrications built from a field measurement.</p>
+          <ul><li>Staircases</li><li>Mount frames</li><li>Custom brackets</li></ul>
+        </article>
+        <article class="svc rv">
+          <span class="svc-num">05</span>
+          <h3>Custom Railings</h3>
+          <p>Patio railing, archways, stair rails and horizontal-bar systems — in raw steel, black semi-gloss, or a rust patina sealed by hand.</p>
+          <ul><li>Patio railing</li><li>Stair rails</li><li>Patina finish</li></ul>
+        </article>
+        <article class="svc rv">
+          <span class="svc-num">06</span>
+          <h3>Design / Build</h3>
+          <p>Concept, field measure, shop drawings, fabrication and install under one contract — so one team owns the fit and the finish.</p>
+          <ul><li>Field measure</li><li>Shop drawings</li><li>Install</li></ul>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- SELECTED WORK -->
+  <section class="sec alt" id="projects">
+    <div class="wrap">
+      <div class="sec-head rv">
+        <div class="kicker"><i></i><span>Selected work</span></div>
+        <h2>Fences, gates and steel that had to fit something.</h2>
+        <p>Pool enclosures in Gilbert, a perimeter fence in Queen Creek, staircases and roof structures for industrial clients, and custom railing for homes across the Valley.</p>
+      </div>
+
+      <div class="wk-bar rv" role="group" aria-label="Filter projects by type">
+        <button class="wk-f on" data-f="all" aria-pressed="true">All<i>7</i></button>
+        <button class="wk-f" data-f="fence" aria-pressed="false">Fence<i>2</i></button>
+        <button class="wk-f" data-f="gates" aria-pressed="false">Gates<i>2</i></button>
+        <button class="wk-f" data-f="railings" aria-pressed="false">Railings<i>1</i></button>
+        <button class="wk-f" data-f="steel" aria-pressed="false">Steel<i>2</i></button>
+        <span class="wk-count" id="wkCount">7 projects</span>
+      </div>
+
+      <div class="wk-wall" id="wkWall">
+        <figure class="wk-card feat rv" data-cat="fence" data-full="images/hero.jpg" data-cap="Horizontal-slat privacy fence between stucco columns — East Valley">
+          <div class="wk-shot">
+            <span class="wk-n">01</span>
+            <img src="images/hero.jpg" alt="Black horizontal-slat metal privacy fence set between stucco-clad columns, with path lighting along the base" loading="lazy" width="1200" height="900" style="object-position:50% 55%">
+          </div>
+          <figcaption class="wk-body">
+            <h3>Horizontal-slat privacy fence</h3>
+            <div class="wk-meta"><span class="wk-tag">Fence</span><span class="wk-loc">Residential &middot; East Valley</span></div>
+          </figcaption>
+        </figure>
+
+        <figure class="wk-card rv" data-cat="gates" data-full="images/gate.jpg" data-cap="Custom wrought iron courtyard gate in matte black powder coat">
+          <div class="wk-shot">
+            <span class="wk-n">02</span>
+            <img src="images/gate.jpg" alt="Matte black wrought iron courtyard gate with scrollwork in a rounded frame, mounted between stone-clad pillars" loading="lazy" width="1200" height="1557" style="object-position:50% 45%">
+          </div>
+          <figcaption class="wk-body">
+            <h3>Courtyard entry gate</h3>
+            <div class="wk-meta"><span class="wk-tag">Gates</span><span class="wk-loc">Custom ironwork</span></div>
+          </figcaption>
+        </figure>
+
+        <figure class="wk-card rv" data-cat="fence" data-full="images/pool.jpg" data-cap="Pool enclosure with arched walk gate — Gilbert">
+          <div class="wk-shot">
+            <span class="wk-n">03</span>
+            <img src="images/pool.jpg" alt="Dark bronze aluminum pool enclosure with an arched walk gate, vertical slats and integrated step lighting" loading="lazy" width="1200" height="800">
+          </div>
+          <figcaption class="wk-body">
+            <h3>Pool enclosure</h3>
+            <div class="wk-meta"><span class="wk-tag">Fence</span><span class="wk-loc">Gilbert</span></div>
+          </figcaption>
+        </figure>
+
+        <figure class="wk-card rv" data-cat="gates" data-full="images/commercial.jpg" data-cap="Access-controlled pool gate with keypad and hydraulic self-closer">
+          <div class="wk-shot">
+            <span class="wk-n">04</span>
+            <img src="images/commercial.jpg" alt="Black powder-coated steel pool gate with expanded metal mesh infill, keypad latch and hydraulic self-closing hinge" loading="lazy" width="1000" height="700">
+          </div>
+          <figcaption class="wk-body">
+            <h3>Access-controlled gate</h3>
+            <div class="wk-meta"><span class="wk-tag">Gates</span><span class="wk-loc">Keypad &amp; self-closing</span></div>
+          </figcaption>
+        </figure>
+
+        <figure class="wk-card rv" data-cat="railings" data-full="images/rail.jpg" data-cap="Horizontal-bar stair railing on a wood-capped pony wall">
+          <div class="wk-shot">
+            <span class="wk-n">05</span>
+            <img src="images/rail.jpg" alt="Matte black horizontal-bar metal stair railing with six evenly spaced bars, mounted on a wood-capped pony wall" loading="lazy" width="1100" height="1453" style="object-position:50% 50%">
+          </div>
+          <figcaption class="wk-body">
+            <h3>Stair railing</h3>
+            <div class="wk-meta"><span class="wk-tag">Railings</span><span class="wk-loc">Horizontal bar</span></div>
+          </figcaption>
+        </figure>
+
+        <figure class="wk-card shop rv" data-cat="steel" data-full="images/weld.jpg" data-cap="Structural steel frame being welded in the shop">
+          <div class="wk-shot">
+            <span class="wk-n">06</span>
+            <img src="images/weld.jpg" alt="Welder fabricating a large structural steel frame on a modular welding table in the shop" loading="lazy" width="1200" height="800">
+          </div>
+          <figcaption class="wk-body">
+            <h3>Structural fabrication</h3>
+            <div class="wk-meta"><span class="wk-tag">Steel</span><span class="wk-loc">Shop weldment</span></div>
+          </figcaption>
+        </figure>
+
+        <figure class="wk-card shop rv" data-cat="steel" data-full="images/steel.jpg" data-cap="Grinding an I-beam to finish before install">
+          <div class="wk-shot">
+            <span class="wk-n">07</span>
+            <img src="images/steel.jpg" alt="Worker grinding the edge of a steel I-beam to finish it before installation" loading="lazy" width="1100" height="2038" style="object-position:50% 42%">
+          </div>
+          <figcaption class="wk-body">
+            <h3>Finish &amp; prep</h3>
+            <div class="wk-meta"><span class="wk-tag">Steel</span><span class="wk-loc">Before install</span></div>
+          </figcaption>
+        </figure>
+      </div>
+
+      <p class="wk-note"><b>About these images.</b> Representative imagery of the work types we build &mdash; not photographs of specific completed jobs. Project photography for a particular build is available on request.</p>
+    </div>
+  </section>
+
+  <!-- PROCESS -->
+  <section class="sec" id="process">
+    <div class="wrap">
+      <div class="sec-head rv">
+        <div class="kicker"><i></i><span>How it runs</span></div>
+        <h2>Four steps, one point of contact.</h2>
+        <p>You deal with the person who measures the opening and signs off the install — not a call centre between them.</p>
+      </div>
+      <div class="proc">
+        <div class="step rv">
+          <div class="step-n">01</div>
+          <h3>Consultation</h3>
+          <p>We walk the site, talk through what the fence or gate has to do, and take real measurements. Free consultation and proposal.</p>
+        </div>
+        <div class="step rv">
+          <div class="step-n">02</div>
+          <h3>Proposal &amp; drawings</h3>
+          <p>A written scope with materials, finish and lead time, plus shop drawings where the detail matters.</p>
+        </div>
+        <div class="step rv">
+          <div class="step-n">03</div>
+          <h3>Fabrication</h3>
+          <p>Cut, welded and finished in our own shop — which is why a custom profile doesn't add six weeks to the schedule.</p>
+        </div>
+        <div class="step rv">
+          <div class="step-n">04</div>
+          <h3>Install &amp; walkthrough</h3>
+          <p>Set, plumbed and anchored, hardware adjusted, then a walkthrough with you before we call it done.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CREDENTIALS -->
+  <section class="sec alt">
+    <div class="wrap cred">
+      <div class="cred-img rv">
+        <img src="images/weld.jpg" alt="Steel frame being welded in the fabrication shop" loading="lazy">
+      </div>
+      <div class="rv">
+        <div class="kicker"><i></i><span>Why Platinum</span></div>
+        <h2 style="font-size:clamp(1.8rem,3vw,2.5rem);font-weight:700;letter-spacing:-.03em;line-height:1.08">We build it ourselves.</h2>
+        <ul class="cred-list">
+          <li>
+            <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="m5 13 4 4L19 7"/></svg>
+            <span><b>Two Arizona licenses.</b> AZ-ROC 335322 and 359732 — fencing and steel, both held by the company that does the work.</span>
+          </li>
+          <li>
+            <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="m5 13 4 4L19 7"/></svg>
+            <span><b>Fabrication in-house.</b> Custom gates, railings and steel come out of our own shop, so the fit is ours to guarantee.</span>
+          </li>
+          <li>
+            <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="m5 13 4 4L19 7"/></svg>
+            <span><b>Commercial to residential.</b> The same crew that builds industrial staircases and roof structures builds a backyard pool fence.</span>
+          </li>
+          <li>
+            <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="m5 13 4 4L19 7"/></svg>
+            <span><b>Free consultations and proposals.</b> No charge to walk the site and price the job properly.</span>
+          </li>
+        </ul>
+        <div class="roc">
+          <span>Licensed</span>
+          <b>AZ-ROC 335322 &nbsp;|&nbsp; 359732</b>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- REVIEWS -->
+  <section class="sec" id="reviews">
+    <div class="wrap">
+      <div class="rev-top rv">
+        <div class="sec-head" style="margin-bottom:0">
+          <div class="kicker"><i></i><span>What clients say</span></div>
+          <h2>Reviews from the job site.</h2>
+        </div>
+        <div class="rating">
+          <div class="num">4.0</div>
+          <div class="meta">
+            <div class="stars">★★★★☆</div>
+            <span>8 Google reviews</span>
+          </div>
+        </div>
+      </div>
+      <div class="rev-grid">
+        <article class="rev rv">
+          <span class="q">&ldquo;</span>
+          <p>Chase was fantastic to work with from beginning to end. I gave him an idea of what I wanted for my front patio railing and archway, and he exceeded my expectations. I couldn't be happier with the final result. Highly recommend this company!</p>
+          <footer>
+            <div class="av">CW</div>
+            <div class="who"><b>Casey Woodard</b><span>Google review</span></div>
+            <div class="rs">★★★★★</div>
+          </footer>
+        </article>
+        <article class="rev rv">
+          <span class="q">&ldquo;</span>
+          <p>Very painstaking, precise, good work and the cost is reasonable. Living on a small farm, with father and grandfather who did similar work, I trust what Chase did 100%. And I say thank you.</p>
+          <footer>
+            <div class="av">RS</div>
+            <div class="who"><b>Rochelle Snyder</b><span>Google review</span></div>
+            <div class="rs">★★★★★</div>
+          </footer>
+        </article>
+      </div>
+      <p class="gal-note">Two of the eight reviews on our Google listing, quoted as written. Read all of them on <a href="https://maps.app.goo.gl/aG7F3LHnDgJErC1n7" target="_blank" rel="noopener" style="color:var(--steel-lit);text-decoration:underline">Google Maps</a>.</p>
+    </div>
+  </section>
+
+  <!-- CONTACT -->
+  <section class="sec alt" id="contact">
+    <div class="wrap">
+      <div class="sec-head rv">
+        <div class="kicker"><i></i><span>Get in touch</span></div>
+        <h2>Let's get it measured.</h2>
+        <p>Call with the opening size, the site and roughly when you need it — we'll tell you what's realistic and what it costs.</p>
+      </div>
+      <div class="contact rv">
+        <div class="c-left">
+          <h2>Platinum Fence &amp; Iron Works</h2>
+          <p>Free consultations and proposals across Queen Creek, Gilbert, Chandler, Mesa, Scottsdale and the wider East Valley.</p>
+          <div class="c-rows">
+            <div class="c-row">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1 1 .4 1.9.7 2.8a2 2 0 0 1-.5 2.1L8.1 9.9a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.8.7a2 2 0 0 1 1.7 2z"/></svg>
+              <div>
+                <div class="lbl">Phone</div>
+                <a class="val" href="tel:+16023691762">(602) 369-1762</a>
+              </div>
+            </div>
+            <div class="c-row">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
+              <div>
+                <div class="lbl">Shop &amp; office</div>
+                <a class="val" href="https://maps.app.goo.gl/aG7F3LHnDgJErC1n7" target="_blank" rel="noopener">19211 E Chandler Hts Rd<small>Queen Creek, AZ</small></a>
+              </div>
+            </div>
+            <div class="c-row">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg>
+              <div style="flex:1">
+                <div class="lbl">Hours</div>
+                <div class="hours" id="hoursList">
+                  <div class="hrow" data-d="1"><span>Monday</span><span>8:30 AM – 4:30 PM</span></div>
+                  <div class="hrow" data-d="2"><span>Tuesday</span><span>8:00 AM – 4:30 PM</span></div>
+                  <div class="hrow" data-d="3"><span>Wednesday</span><span>8:00 AM – 4:30 PM</span></div>
+                  <div class="hrow" data-d="4"><span>Thursday</span><span>8:00 AM – 4:30 PM</span></div>
+                  <div class="hrow" data-d="5"><span>Friday</span><span>8:00 AM – 4:00 PM</span></div>
+                  <div class="hrow" data-d="6"><span>Saturday</span><span>8:00 AM – 12:00 PM</span></div>
+                  <div class="hrow" data-d="0"><span>Sunday</span><span>Closed</span></div>
+                </div>
+                <div class="status" id="status"><i></i><span>Checking hours…</span></div>
+              </div>
+            </div>
+            <div class="c-row">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M12 2 4 5v6c0 5 3.4 9.4 8 11 4.6-1.6 8-6 8-11V5l-8-3z"/></svg>
+              <div>
+                <div class="lbl">License</div>
+                <div class="val">AZ-ROC 335322 &nbsp;|&nbsp; 359732</div>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="c-map">
+          <iframe title="Map showing Platinum Fence &amp; Iron Works in Queen Creek, Arizona" src="https://www.google.com/maps?q=19211+E+Chandler+Hts+Rd,+Queen+Creek,+AZ&output=embed" loading="lazy" referrerpolicy="no-referrer-when-downgrade" allowfullscreen></iframe>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site">
+  <div class="wrap">
+    <div class="f-top">
+      <div class="f-brand">
+        <img src="images/logo.png" alt="Platinum Fence &amp; Iron Works logo">
+        <p>Fence and gate systems, access controls, structural and miscellaneous steel. Fabricated and installed in Arizona's East Valley.</p>
+      </div>
+      <div class="f-col">
+        <h4>Services</h4>
+        <a href="#services">Fence &amp; gate systems</a>
+        <a href="#services">Access controls</a>
+        <a href="#services">Structural steel</a>
+        <a href="#services">Miscellaneous steel</a>
+        <a href="#services">Custom railings</a>
+      </div>
+      <div class="f-col">
+        <h4>Company</h4>
+        <a href="#projects">Projects</a>
+        <a href="#process">Process</a>
+        <a href="#reviews">Reviews</a>
+        <a href="#contact">Contact</a>
+      </div>
+      <div class="f-col">
+        <h4>Contact</h4>
+        <a href="tel:+16023691762">(602) 369-1762</a>
+        <p>19211 E Chandler Hts Rd<br>Queen Creek, AZ</p>
+        <a href="https://www.instagram.com/platinum_ironworks/" target="_blank" rel="noopener">Instagram</a>
+        <a href="https://www.facebook.com/PlatinumIronLLC/" target="_blank" rel="noopener">Facebook</a>
+      </div>
+    </div>
+    <div class="f-bot">
+      <span>&copy; <span id="yr">2026</span> Platinum Fence &amp; Iron Works LLC. AZ-ROC 335322 | 359732.</span>
+      <span class="script">Built to the line.</span>
+    </div>
+  </div>
+</footer>
+
+<!-- LIGHTBOX -->
+<div class="lb" id="lb" role="dialog" aria-modal="true" aria-label="Project image">
+  <button class="lb-x" id="lbX" aria-label="Close">&times;</button>
+  <button class="lb-p" id="lbP" aria-label="Previous">&#8249;</button>
+  <img id="lbImg" src="" alt="">
+  <button class="lb-n" id="lbN" aria-label="Next">&#8250;</button>
+  <div class="lb-cap" id="lbCap"></div>
+</div>
+
+<script>
+(function(){
+  'use strict';
+
+  /* year */
+  var yr = document.getElementById('yr');
+  if (yr) yr.textContent = new Date().getFullYear();
+
+  /* sticky header state */
+  var hdr = document.getElementById('hdr');
+  function onScroll(){
+    if (window.scrollY > 12) hdr.classList.add('solid');
+    else hdr.classList.remove('solid');
+  }
+  window.addEventListener('scroll', onScroll, {passive:true});
+  onScroll();
+
+  /* mobile menu */
+  var burger = document.getElementById('burger');
+  var mmenu = document.getElementById('mmenu');
+  burger.addEventListener('click', function(){
+    var open = mmenu.classList.toggle('open');
+    burger.classList.toggle('open', open);
+    burger.setAttribute('aria-expanded', open ? 'true' : 'false');
+  });
+  Array.prototype.forEach.call(mmenu.querySelectorAll('a'), function(a){
+    a.addEventListener('click', function(){
+      mmenu.classList.remove('open');
+      burger.classList.remove('open');
+      burger.setAttribute('aria-expanded','false');
+    });
+  });
+
+  /* reveal on scroll */
+  var rvs = document.querySelectorAll('.rv');
+  if ('IntersectionObserver' in window){
+    var io = new IntersectionObserver(function(entries){
+      entries.forEach(function(e){
+        if (e.isIntersecting){ e.target.classList.add('in'); io.unobserve(e.target); }
+      });
+    }, {threshold:0.12, rootMargin:'0px 0px -40px 0px'});
+    Array.prototype.forEach.call(rvs, function(el){ io.observe(el); });
+  } else {
+    Array.prototype.forEach.call(rvs, function(el){ el.classList.add('in'); });
+  }
+
+  /* lightbox */
+  var items = Array.prototype.slice.call(document.querySelectorAll('.wk-card'));
+  var lb = document.getElementById('lb');
+  var lbImg = document.getElementById('lbImg');
+  var lbCap = document.getElementById('lbCap');
+  var idx = 0;
+
+  function visibleItems(){
+    return items.filter(function(el){ return !el.classList.contains('hide'); });
+  }
+
+  function show(i){
+    var vis = visibleItems();
+    if (!vis.length) return;
+    idx = (i + vis.length) % vis.length;
+    var el = vis[idx];
+    lbImg.src = el.getAttribute('data-full');
+    lbImg.alt = el.querySelector('img') ? el.querySelector('img').alt : '';
+    lbCap.textContent = el.getAttribute('data-cap') || '';
+  }
+  function openLb(el){
+    var vis = visibleItems();
+    var i = vis.indexOf(el);
+    show(i < 0 ? 0 : i);
+    lb.classList.add('open');
+    document.body.style.overflow = 'hidden';
+  }
+  function closeLb(){
+    lb.classList.remove('open');
+    document.body.style.overflow = '';
+  }
+  items.forEach(function(el){
+    el.addEventListener('click', function(){ openLb(el); });
+    el.setAttribute('tabindex','0');
+    el.setAttribute('role','button');
+    el.addEventListener('keydown', function(ev){
+      if (ev.key === 'Enter' || ev.key === ' '){ ev.preventDefault(); openLb(el); }
+    });
+  });
+
+  /* work filter */
+  var filters = Array.prototype.slice.call(document.querySelectorAll('.wk-f'));
+  var wkCount = document.getElementById('wkCount');
+  filters.forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var f = btn.getAttribute('data-f');
+      filters.forEach(function(b){
+        var on = b === btn;
+        b.classList.toggle('on', on);
+        b.setAttribute('aria-pressed', on ? 'true' : 'false');
+      });
+      var shown = 0;
+      items.forEach(function(el){
+        var match = (f === 'all' || el.getAttribute('data-cat') === f);
+        el.classList.toggle('hide', !match);
+        if (match) shown++;
+      });
+      if (wkCount) wkCount.textContent = shown + (shown === 1 ? ' project' : ' projects');
+    });
+  });
+  document.getElementById('lbX').addEventListener('click', closeLb);
+  document.getElementById('lbP').addEventListener('click', function(e){ e.stopPropagation(); show(idx-1); });
+  document.getElementById('lbN').addEventListener('click', function(e){ e.stopPropagation(); show(idx+1); });
+  lb.addEventListener('click', function(e){ if (e.target === lb) closeLb(); });
+  document.addEventListener('keydown', function(e){
+    if (!lb.classList.contains('open')) return;
+    if (e.key === 'Escape') closeLb();
+    if (e.key === 'ArrowLeft') show(idx-1);
+    if (e.key === 'ArrowRight') show(idx+1);
+  });
+
+  /* open / closed status in Arizona time (America/Phoenix, no DST) */
+  var HOURS = {
+    0: null,
+    1: [8.5, 16.5],
+    2: [8, 16.5],
+    3: [8, 16.5],
+    4: [8, 16.5],
+    5: [8, 16],
+    6: [8, 12]
+  };
+  var DAYNAME = ['Sunday','Monday','Tuesday','Wednesday','Thursday','Friday','Saturday'];
+
+  function fmt(h){
+    var hr = Math.floor(h);
+    var mn = Math.round((h - hr) * 60);
+    var ap = hr >= 12 ? 'PM' : 'AM';
+    var h12 = hr % 12; if (h12 === 0) h12 = 12;
+    return h12 + (mn ? ':' + (mn < 10 ? '0' + mn : mn) : '') + ' ' + ap;
+  }
+
+  function azNow(){
+    try {
+      var parts = new Intl.DateTimeFormat('en-US', {
+        timeZone:'America/Phoenix', weekday:'short', hour:'2-digit', minute:'2-digit', hour12:false
+      }).formatToParts(new Date());
+      var map = {};
+      parts.forEach(function(p){ map[p.type] = p.value; });
+      var names = {Sun:0,Mon:1,Tue:2,Wed:3,Thu:4,Fri:5,Sat:6};
+      var d = names[map.weekday];
+      var h = parseInt(map.hour, 10) % 24;
+      var m = parseInt(map.minute, 10);
+      return {day:d, hour:h + m/60};
+    } catch(err){
+      var n = new Date();
+      return {day:n.getDay(), hour:n.getHours() + n.getMinutes()/60};
+    }
+  }
+
+  function updateStatus(){
+    var now = azNow();
+    var st = document.getElementById('status');
+    var rows = document.querySelectorAll('#hoursList .hrow');
+    Array.prototype.forEach.call(rows, function(r){
+      r.classList.toggle('today', parseInt(r.getAttribute('data-d'),10) === now.day);
+    });
+    if (!st) return;
+    var today = HOURS[now.day];
+    var label = st.querySelector('span');
+    st.classList.remove('open','closed');
+    if (today && now.hour >= today[0] && now.hour < today[1]){
+      st.classList.add('open');
+      label.textContent = 'Open now · closes ' + fmt(today[1]);
+    } else if (today && now.hour < today[0]){
+      st.classList.add('closed');
+      label.textContent = 'Closed · opens today ' + fmt(today[0]);
+    } else {
+      var d = now.day, tries = 0;
+      do { d = (d + 1) % 7; tries++; } while (!HOURS[d] && tries < 8);
+      st.classList.add('closed');
+      label.textContent = HOURS[d]
+        ? 'Closed · opens ' + (tries === 1 ? 'tomorrow' : DAYNAME[d]) + ' ' + fmt(HOURS[d][0])
+        : 'Closed';
+    }
+  }
+  updateStatus();
+  setInterval(updateStatus, 60000);
+})();
+</script>
+</body>
+</html>
